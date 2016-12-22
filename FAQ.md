@@ -78,7 +78,7 @@ There are three possible 2FA modes. Whether they are available depends on your s
 
 Generally all modes which are listed first in the 2FA mode overview are more secure and these which are listed last are less secure. In general the ones listed below however provide more convenience.
 
-You can just try them out or read [the detailed and somewhat technical description of the different modes](../blob/master/2faMethods.md) to get more details of how they work and what advantages and disadvantages they have.
+You can just try them out or read [the detailed and somewhat technical description of the different modes](../blob/master/docs/2faMethods.md) to get more details of how they work and what advantages and disadvantages they have.
 
 ### What happens if I lose my Threema ID as a 2FA user?
 
