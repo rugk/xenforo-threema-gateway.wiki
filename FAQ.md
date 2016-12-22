@@ -78,7 +78,7 @@ There are three possible 2FA modes. Whether they are available depends on your s
 
 Generally all modes which are listed first in the 2FA mode overview are more secure and these which are listed last are less secure. In general the ones listed below however provide more convenience.
 
-You can jsut try them out or read [the detailed and somewhat technical description of the different modes](../doc/2faMethods) to get more details of how they work and what advantages and disadvantages they have.
+You can just try them out or read [the detailed and somewhat technical description of the different modes](../blob/master/2faMethods.md) to get more details of how they work and what advantages and disadvantages they have.
 
 ### What happens if I lose my Threema ID as a 2FA user?
 
@@ -97,7 +97,7 @@ If only the "conventional" mode is available, you can see it in the description 
 
 If this sentence is not shown there, no end-to-end encryption is used.
 
-Note that bad server admins could of course manipulate this system, but if your server admin does this, you might think about your membership in the forum again.
+Note that bad server admins could of course manipulate this system, but if your server admin does this, you might rethink your membership in the forum again.
 
 ## Setup and Troubleshooting
 
@@ -201,14 +201,16 @@ If you get the MySQLi exception, you will always get two logged exceptions for e
 ### What are replay attacks and what does the checkbox "Harden replay attack protection" do?
 
 A [replay attack](https://en.wikipedia.org/wiki/Replay_attack) is an attack where a message (e.g. a 2FA login message) is send to your XenForo instance again altghough it has already been received before.
-All included 2FA modes however have replay attack protection build in (which is technically assured, because of tzhe different secrets/codes they rely on). However as this add-on also provides an API for other add-ons this setting might be useful to activate if another application cannot ensure this.
+All included 2FA modes however have replay attack protection built-in (which is technically assured through the different secrets/codes they rely on). However as this add-on also provides an API for other add-ons, so it might be useful to enable this setting if another application cannot ensure this.
 
 When the option is disabled "only" the "defaults" for this protection are applied. The server stores all message IDs for at least 14 days (or whatever number you set in "Reject old messages when receiving") and afterwards may delete them if they are not needed anymore. When a message is received it can never have the same message ID as a previously saved one, which prevents that such already sent messages can be received.
 14 days are the default limit as the Threema server stores messages at most for 14 days and deletes them afterwards.  
-The Gateway server could theoretically act maliciously and reset these messages after 14 days and they would not be rejected, but this assumes a hacked or misbehaving Threema server server, which is usually not your threat model.  
 If such an attack happens, you should get one of the messages outlined in the question above.
+The Gateway server could theoretically act maliciously and resent these messages after 14 days and they would not be rejected by default, but this assumes a hacked or misbehaving Threema Gateway server, which is usually not your threat model.  
 
-When the option is enabled the message IDs are never deleted, which makes sure all messages can always be verified no matter when they were sent. Naturally this stores some more data in your database and may slow down your queries/message receiving processing a bit.
+When the option is enabled the message IDs are never deleted, which makes sure all messages can always be verified no matter when they were sent. Naturally this stores some more (meta) data in your database and may slow down your queries/message receiving processing a bit.
+
+So the reason for not using such a hard replay attack protection is that we can minimize the amount of meta data stored on the server and delete useless messages.
 
 Note that changing this setting does not affect previously received messages.
 
@@ -235,7 +237,7 @@ If it does not work also make sure that the users have the "lookup" permission.
 
 ### Messages are not send or received. What should I do?
 
-You should make sure you [setup](../doc/setup) everything correctly. Visit the ACP options page and look at the status. There you will maybe see error messages. Also make sure you have enough credits to send messages.
+You should make sure you [setup](Setup) everything correctly. Visit the ACP options page and look at the status. There you will maybe see error messages. Also make sure you have enough credits to send messages.
 
 If this does not help, consider opening an issue.
 
