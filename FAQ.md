@@ -78,7 +78,7 @@ There are three possible 2FA modes. Whether they are available depends on your s
 
 Generally all modes which are listed first in the 2FA mode overview are more secure and these which are listed last are less secure. In general the ones listed below however provide more convenience.
 
-You can jsut try them out or read [the detailed and somewhat technical description of the different modes](../doc/2faMethods.md) to get more details of how they work and what advantages and disadvantages they have.
+You can jsut try them out or read [the detailed and somewhat technical description of the different modes](../doc/2faMethods) to get more details of how they work and what advantages and disadvantages they have.
 
 ### What happens if I lose my Threema ID as a 2FA user?
 
@@ -103,7 +103,7 @@ Note that bad server admins could of course manipulate this system, but if your 
 
 ### I have installed the add-on. What to do now? How can I set it up?
 
-See [Setup](../doc/setup.md).
+See [Setup](../doc/setup).
 
 ### How can I setup a PHP keystore?
 
@@ -235,7 +235,7 @@ If it does not work also make sure that the users have the "lookup" permission.
 
 ### Messages are not send or received. What should I do?
 
-You should make sure you [setup](../doc/setup.md) everything correctly. Visit the ACP options page and look at the status. There you will maybe see error messages. Also make sure you have enough credits to send messages.
+You should make sure you [setup](../doc/setup) everything correctly. Visit the ACP options page and look at the status. There you will maybe see error messages. Also make sure you have enough credits to send messages.
 
 If this does not help, consider opening an issue.
 
