@@ -103,7 +103,7 @@ Note that bad server admins could of course manipulate this system, but if your 
 
 ### I have installed the add-on. What to do now? How can I set it up?
 
-See [Setup](../doc/setup).
+See [Setup](Setup).
 
 ### How can I setup a PHP keystore?
 
