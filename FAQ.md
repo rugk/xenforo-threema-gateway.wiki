@@ -68,7 +68,7 @@ We will see. Currently I could not test it.
 This is a nice idea and from a technical point of view certainly possible. All incoming messages are already saved in the database and sending messages is as simple as calling a method in the Sender action handler.
 
 However a web interface implementation is a huge tasks, if it is considered to be a complete implementation.
-This feature request is tracked in issue [#??](https://github.com/#TODO) and if you want to help, please have a look there.
+This feature request is tracked in issue [#6](https://github.com/rugk/xenforo-threema-gateway/issues/6) and if you want to help, please have a look there.
 
 ## Using Two-factor-authentication
 
@@ -125,43 +125,45 @@ When you do so, please be aware that every update of this addon overwrites these
 
    ```php
    /**
-    * @var string $GatewayId Your own Threema Gateway ID
+    * @var string $gatewayId Your own Threema Gateway ID
     */
-   private $GatewayId = '';
+   private $gatewayId = '';
 
    /**
-    * @var string $GatewaySecret Your own Threema Gateway Secret
+    * @var string $gatewaySecret Your own Threema Gateway secret
     */
-   private $GatewaySecret = '';
+   private $gatewaySecret = '';
 
    /**
-    * @var string $PrivateKey Your own private key
+    * @var string $privateKey Your own private key
     */
-   private $PrivateKey = '';
+   private $privateKey = '';
    ```
 
 2. Replace the values in such a way that they e.g. look like this:
 
    ```php
    /**
-    * @var string $GatewayId Your own Threema Gateway ID
+    * @var string $gatewayId Your own Threema Gateway ID
     */
-   private $GatewayId = '*MYAPIID';
+   private $gatewayId = '*MYAPIID';
 
    /**
-    * @var string $GatewaySecret Your own Threema Gateway Secret
+    * @var string $gatewaySecret Your own Threema Gateway secret
     */
-   private $GatewaySecret = 'ab2defghijKlmnOp';
+   private $gatewaySecret = 'ab2defghijKlmnOp';
 
    /**
-    * @var string $PrivateKey Your own private key
+    * @var string $privateKey Your own private key
     */
-   private $PrivateKey = 'private:94af3260fa2a19adc8e82e82be598be15bc6ad6f47c8ee303cb185ef860e16d2';
+   private $privateKey = 'private:94af3260fa2a19adc8e82e82be598be15bc6ad6f47c8ee303cb185ef860e16d2';
    ```
+   
+   Of course, you do not have to enter all data there. You can also leave some data in the ACP.
 
 3. Now you can remove all data in the ACP options (just set them to a blank field) and if everything is correct you will still see your remaining credits. If not, there will be an error.
 
-Note that the health check displays an error for the edited file afterwards. If you do not want this you can calculate the checksum of the changed file and replace it in `library\ThreemaGateway\Listener\FileHealthCheck.php`.
+Note that the health check displays an error for the edited file afterwards. If you do not want this you can calculate the checksum (MD5) of the changed file and replace it in `library/ThreemaGateway/Listener/Data/FileSums.php`.
 
 ### What is debug logging?
 
@@ -182,12 +184,14 @@ Afterwards go intop the ACP options and at the bottom you will find some new set
 
 **Important:** Please make sure that the text file cannot be accessed by anyone else than yourself! Especially secure it for 
 
-### I get the server error "unsupported message type [TODO: check correct exection]". What does it mean?
+### I get the server error "Message cannot be processed: [Threema\MsgApi\Exceptions\UnsupportedMessageTypeException]". What does it mean?
 
 This means that someone tried to send you a message, which is not yet supported by the Threema Gateway. This could e.g. include video messages, which are a different type of messages than e.g. file messages and are not yet supported by the Threema Gateway.
 What message types are supported depends on the Threema MSGAPI PHP-SDK.
 
 You can savely ignore this error messages. If you want to get more information about it (e.g. who is sending the message) you can use the [debug logging](#how-can-i-enable-debug-logging).
+
+Note that when this exception occurs usually two errors will be logged, where the first one is the original one returned by the Threema PHP-SDK (that's the error with no text) and the second one is a more user-friendly message.
 
 ### I get the server error "Message […] has already been received and is already saved. This may indicate a replay attack." or "Message could not be saved: [Zend_Db_Statement_Mysqli_Exception] Mysqli statement execute error : Duplicate entry '[…]' for key 'PRIMARY'". What does it mean?
 
@@ -235,7 +239,7 @@ Also mail addresses will be automatically looked up if the corresponding option 
 Note that your users have to include the [country calling codes](https://en.wikipedia.org/wiki/List_of_country_calling_codes) in the phone number. So e.g. they have to write "+41 791 234567" instead of "0791 234567". However spaces and the "+" sign at the beginning are not required.  
 If it does not work also make sure that the users have the "lookup" permission.
 
-### Messages are not send or received. What should I do?
+### Messages are not sent or received. What should I do?
 
 You should make sure you [setup](Setup) everything correctly. Visit the ACP options page and look at the status. There you will maybe see error messages. Also make sure you have enough credits to send messages.
 
