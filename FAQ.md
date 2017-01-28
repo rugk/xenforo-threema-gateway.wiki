@@ -320,7 +320,7 @@ Or to say it in another way: If this software would be closed-source and with a 
 And BTW: You need to pay  money for using the Gateway anyway, so this here should not be a big investment.
 
 However most people are just accustomed to click-through any donation options or ignore them even if they could easily pay some money and would think the project is worth it. But when they can get it free, they use it.
-That's why I only offer the release files as a "gift" after donating. They are neigher secured by anti-ad-block-software nor require you to use shady installers, which automatically populate your computer with toolbars, but you can show your respect by spending some money for this project.
+That's why I offer the release files as a "gift" after donating. They are neigher secured by anti-ad-block-software nor require you to use shady installers, which automatically populate your computer with toolbars, but you can show your respect by spending some money for this project.
 
 ### Do I need to pay for each release/for every year or so?
 
