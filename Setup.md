@@ -11,7 +11,7 @@
 7. When you want to use the end-to-end encrypted mode continue with the next step.
 8. You should now install libsodium. There are different ways to do this. One way is e.g. described on the [official libsodium site](https://download.libsodium.org/doc/installation/). Some others are explained [in this guide](https://paragonie.com/book/pecl-libsodium/read/00-intro.md#installing-libsodium).  
     You also need to install a php-binding for libsodium. This is described [in step one](https://github.com/rugk/threema-msgapi-sdk-php/wiki/How-to-generate-a-new-key-pair-and-send-a-message#1-preparation) of the "generate a new key pair" guide.
-    If you are using a shared hoster, please ask them to install it for you. There is a also the chance that this library is already installed by your hoster.
+    If you are using a shared hoster, please ask them to install it for you. There is a also the chance that this library has already been installed by your hoster.
 
 \* It has to be said that your users could already see a minor difference: The custom user field for their Threema ID is already added. But this should not cause any inconveniences as by default only the format of the input is checked.
 
