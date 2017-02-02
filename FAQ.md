@@ -77,7 +77,7 @@ As always with [FLOSS](https://en.wikipedia.org/wiki/Free_and_open-source_softwa
 
 ### Is this compatible to XenForo v2?
 
-We will see. Currently I could not test it.
+We will see. Currently I assume some things have to be modified, but this really depends on what is exactly chnaged in XenForo v2.
 
 ### Is/Was Threema involved with the development of this product?
 
@@ -225,7 +225,7 @@ If you get the MySQLi exception, you will always get two logged exceptions for e
 
 ### What are replay attacks and what does the checkbox "Harden replay attack protection" do?
 
-A [replay attack](https://en.wikipedia.org/wiki/Replay_attack) is an attack where a message (e.g. a 2FA login message) is send to your XenForo instance again altghough it has already been received before.
+A [replay attack](https://en.wikipedia.org/wiki/Replay_attack) is an attack where a message (e.g. a 2FA login message) is send to your XenForo instance again although it has already been received before.
 All included 2FA modes however have replay attack protection built-in (which is technically assured through the different secrets/codes they rely on). However as this add-on also provides an API for other add-ons, so it might be useful to enable this setting if another application cannot ensure this.
 
 When the option is disabled "only" the "defaults" for this protection are applied. The server stores all message IDs for at least 14 days (or whatever number you set in "Reject old messages when receiving") and afterwards may delete them if they are not needed anymore. When a message is received it can never have the same message ID as a previously saved one, which prevents that such already sent messages can be received.
@@ -307,7 +307,7 @@ However you can use Unicode characters in the format `\u<hexnum>`. You can use t
 ### Why do I have to donate to get the release files?
 
 You do not have to, but it is the best and easiest way to get current, signed releases of the official project.
-Much work has been put into this projects since I started developing it in 2015 and altghough I provide it in an open and free (as in freedom) manner, it is nice to get something back. And last but not least it also ensures that I can develop on it in the future ad this project does not die.
+Much work has been put into this projects since I started developing it in 2015 and although I provide it in an open and free (as in freedom) manner, it is nice to get something back. And last but not least it also ensures that I can develop on it in the future ad this project does not die.
 
 ### So you sell open-source software? Is this even allowed?
 
@@ -326,11 +326,14 @@ That's why I offer the release files as a "gift" after donating. They are neighe
 
 No, not at all. As long as I provide releases and you have access to them (which you get after donating) you can download them.
 
+I may however require another "payment" for a new mayor release (`1.x.y` to `2.x.y`), which may e.g. be released when I adapt this project to XenForo v2, but this does really depend on the changes done in the add-on and currently I do not see any mayor release coming.
+
 ### Can I also pay without PayPal?
 
 Sure, there are [donation options](../Readme.md#support-this-project), but currently you only get the release files when using PayPal to donate the required amount I list on the release page.
 However when you donate an equal amount of money using another payment method, you can also drop me a mail with a screenshot, your used user name/account for the payment and the exact date/time when you donated. I will then get back to you as soon as possible, to send you the release files.
-In case you use Gratipay.com I cannot reliablily determinate who and what amount you are sending. This is [intentional](https://gratipay.com/about/features/#who) and I can nothing do about this, so unfortunately I cannot yet support Gratipay here. Maybe use another payment method first or so, altghough I very much like the concept of Gratipay.
+
+In case you use Gratipay.com I cannot reliablily determinate who and what amount you are sending. This is [intentional](https://gratipay.com/about/features/#who) and I can nothing do about this, so unfortunately I cannot yet support Gratipay here. Maybe use another payment method first or so, although I very much like the concept of Gratipay.
 
 ### Can I get my money back?
 
