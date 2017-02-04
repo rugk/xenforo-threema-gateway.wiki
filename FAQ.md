@@ -34,7 +34,7 @@ The reason is that XenForo 1.5 introduced two-factor-authentication and the 2FA 
 This has several reasons:
 
 1. WhatsApp is not privacy aware.
-2. WhatsApp does not have an easy-to-use, secure API which allow sending or receiving of such messages.
+2. WhatsApp does not have an easy-to-use, secure API which allows sending or receiving of such messages.
 
 The advantages of Threema (Gateway) are:
 
@@ -226,7 +226,7 @@ If you get the MySQLi exception, you will always get two logged exceptions for e
 ### What are replay attacks and what does the checkbox "Harden replay attack protection" do?
 
 A [replay attack](https://en.wikipedia.org/wiki/Replay_attack) is an attack where a message (e.g. a 2FA login message) is send to your XenForo instance again although it has already been received before.
-All included 2FA modes however have replay attack protection built-in (which is technically assured through the different secrets/codes they rely on). However as this add-on also provides an API for other add-ons, so it might be useful to enable this setting if another application cannot ensure this.
+All included 2FA modes however have replay attack protection built-in (which is technically assured through the different secrets/codes they rely on). However as this add-on also provides an API for other add-ons, it might be useful to enable this setting if another application cannot ensure this.
 
 When the option is disabled "only" the "defaults" for this protection are applied. The server stores all message IDs for at least 14 days (or whatever number you set in "Reject old messages when receiving") and afterwards may delete them if they are not needed anymore. When a message is received it can never have the same message ID as a previously saved one, which prevents that such already sent messages can be received.
 14 days are the default limit as the Threema server stores messages at most for 14 days and deletes them afterwards.  
