@@ -47,6 +47,8 @@ The advantages of Threema (Gateway) are:
 
 Of course the secure-messaging app Threema itself [**has many other advantages**](https://threema.ch/en/faq/special_because) and [on the official Gateway website](https://gateway.threema.ch) some other advantages of the Threema Gateway are listed.
 
+More information about Threema and Threema's user base can be found [in the press paper](https://threema.ch/press-files/1_press_info/Press-Info_Threema_EN.pdf) ([German version](https://threema.ch/press-files/1_press_info/Press-Info_Threema_DE.pdf)).
+
 ### And why no other messenger such as Telegram or Signal?
 
 These two messengers also have no easy and secure API for sending messages to users. Telegram uses some self-built cryptographic algorithm for end-to-end-encrypted messages, which cannot be considered secure.
