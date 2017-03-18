@@ -38,7 +38,7 @@ This has several reasons:
 
 The advantages of Threema (Gateway) are:
 
-1. The messages can be send **end-to-end encrypted**.
+1. The messages can be sent **end-to-end encrypted**.
 2. It is **cheap**. (cheaper than SMS)
 3. It works **internationally** without problems.
 4. Threema users can stay **anonymous** without having to reveal their phone number.
