@@ -42,7 +42,7 @@ The advantages of Threema (Gateway) are:
 2. It is **cheap**. (cheaper than SMS)
 3. It works **internationally** without problems.
 4. Threema users can stay **anonymous** without having to reveal their phone number.
-5. The messages are all send through servers in **Switzerland**.
+5. The messages are all sent through servers in **Switzerland**.
 6. Threema allows you to **accept/decline** messages, which is used in the "Fast login" method.
 
 Of course the secure-messaging app Threema itself [**has many other advantages**](https://threema.ch/en/faq/special_because) and [on the official Gateway website](https://gateway.threema.ch) some other advantages of the Threema Gateway are listed.
@@ -335,7 +335,7 @@ I may however require another "payment" for a new mayor release (`1.x.y` to `2.x
 Sure, there are [donation options](../Readme.md#support-this-project), but currently you only get the release files when using PayPal to donate the required amount I list on the release page.
 However when you donate an equal amount of money using another payment method, you can also drop me a mail with a screenshot, your used user name/account for the payment and the exact date/time when you donated. I will then get back to you as soon as possible, to send you the release files.
 
-In case you use Gratipay.com I cannot reliablily determinate who and what amount you are sending. This is [intentional](https://gratipay.com/about/features/#who) and I can nothing do about this, so unfortunately I cannot yet support Gratipay here. Maybe use another payment method first or so, although I very much like the concept of Gratipay.
+In case you use Gratipay.com I cannot reliablily determinate who and what amount you are sending. This is [intentional](https://gratipay.com/about/features/#who) and I can do nothing about this, so unfortunately I cannot yet support Gratipay here. Maybe use another payment method first or so, although I very much like the concept of Gratipay.
 
 ### Can I get my money back?
 
