@@ -115,7 +115,7 @@ Always remember to [create a backup](https://threema.ch/en/faq/id_backup_expl) o
 
 Yes. At first if the modes "reversed" or "fast login" are available, which require the server admin to receive messages, you can be sure that end-to-end encryption is used as this is a requirement by Threema.
 
-If only the "conventional" mode is available, you can see it in the description of all available modes as the last sentence clearly states when E2E encryption is used:
+If only the "conventional" mode is available, you can see it in the description of all available modes as the last sentence of this mode clearly states when E2E encryption is used:
 > The message is sent end-to-end encrypted.
 
 If this sentence is not shown there, no end-to-end encryption is used.
@@ -135,7 +135,7 @@ However when you think you want to use a PHP keystore follow this steps:
 
 1. Create a php file in `library/ThreemaGateway`, e.g. `library/ThreemaGateway/mykeystore.php`.
 2. Make sure it is writable. If not e.g. use `chmod` to make it writable. You will get an error later if it is not writable.  
-    Also make sure to make it "read-only" for other users on the system, so only the process running PHP with XenForo can read (& write) to it.
+    Also make sure to make it inaccessible for other users on the system, so only the process running PHP with XenForo can read (& write) to it.
 3. Go to the Threema Gateway settings in the ACP and select "Use PHP Keystore (not recommend)".
 4. Enter the filename (and extension) of your PHP keystore, e.g. `mykeystore.php`.
 5. Save the changes.
@@ -205,7 +205,7 @@ To make it harder to accidentially enable it or leave it enabled, it is required
 To enable logging, first activate XenForo's debug mode.
 Afterwards go intop the ACP options and at the bottom you will find some new settings including one to log all messages into a text file.
 
-**Important:** Please make sure that the text file cannot be accessed by anyone else than yourself! Especially secure it for 
+**Important:** Please make sure that the text file cannot be accessed by anyone else than yourself! Especially prevent it from being accessed from the web, i.e. place it outside of your web root if possible.
 
 ### I get the server error "Message cannot be processed: [Threema\MsgApi\Exceptions\UnsupportedMessageTypeException]". What does it mean?
 
